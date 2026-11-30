@@ -55,3 +55,24 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Visual Studio IDE & user-specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.userprefs
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Optional: Uncomment if local agent notes should not be pushed to GitHub
+.agents/
